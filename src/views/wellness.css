@@ -1,0 +1,33 @@
+.wellness-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.wellness-container2 {
+  display: none;
+}
+ 
+.wellness-container3 {
+  display: contents;
+}
+ 
+.wellness-container4 {
+  display: none;
+}
+ 
+.wellness-container5 {
+  display: contents;
+}
+ 
+.wellness-container6 {
+  display: none;
+}
+ 
+.wellness-container7 {
+  display: contents;
+}
+ 
+.wellness-theme-toggleicon2 {
+  display: none;
+}

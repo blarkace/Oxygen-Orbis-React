@@ -1,0 +1,35 @@
+.menu-container10 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.menu-container11 {
+  display: none;
+}
+ 
+.menu-container12 {
+  display: contents;
+}
+ 
+.menu-container13 {
+  display: none;
+}
+ 
+.menu-container14 {
+  display: contents;
+}
+ 
+.menu-container15 {
+  display: none;
+}
+ 
+.menu-container16 {
+  display: contents;
+}
+ 
+@media(max-width: 1600px) {
+  .menu-option-chip3 {
+    display: none;
+  }
+}

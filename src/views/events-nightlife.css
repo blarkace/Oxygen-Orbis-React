@@ -1,0 +1,94 @@
+.events-nightlife-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.events-nightlife-container2 {
+  display: none;
+}
+ 
+.events-nightlife-container3 {
+  display: contents;
+}
+ 
+.events-nightlife-container4 {
+  display: none;
+}
+ 
+.events-nightlife-container5 {
+  display: contents;
+}
+ 
+.events-nightlife-container6 {
+  display: none;
+}
+ 
+.events-nightlife-container7 {
+  display: contents;
+}
+ 
+.events-nightlife-hotspot1 {
+  top: 28%;
+  left: 42%;
+}
+ 
+.events-nightlife-hotspot2 {
+  top: 56%;
+  left: 68%;
+}
+ 
+.events-nightlife-hotspot3 {
+  top: 74%;
+  left: 28%;
+}
+ 
+@media(max-width: 1600px) {
+  .events-nightlife-icon10 {
+    width: 25px;
+    height: 26px;
+  }
+  .events-nightlife-hero-audio-preview {
+    display: none;
+  }
+  .events-nightlife-hero-cta-group {
+    display: none;
+  }
+  .events-nightlife-btn1 {
+    display: none;
+  }
+  .events-nightlife-event-posters {
+    display: none;
+  }
+  .events-nightlife-option-card3 {
+    display: none;
+  }
+  .events-nightlife-icon28 {
+    width: 25px;
+    height: 25px;
+  }
+  .events-nightlife-mini-event-card1 {
+    height: 293px;
+  }
+  .events-nightlife-mini-event-card2 {
+    height: 291px;
+  }
+  .events-nightlife-mini-event-card3 {
+    height: 291px;
+  }
+  .events-nightlife-mini-card-content3 {
+    height: 89px;
+  }
+  .events-nightlife-text33 {
+    height: 31px;
+  }
+  .events-nightlife-mini-event-card4 {
+    height: 291px;
+  }
+  .events-nightlife-mini-event-card5 {
+    height: 291px;
+  }
+  .events-nightlife-venue-access {
+    display: none;
+  }
+}

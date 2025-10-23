@@ -1,0 +1,69 @@
+.rooms-booking-container1 {
+  width: 100%;
+  display: block;
+  min-height: 100vh;
+}
+ 
+.rooms-booking-container2 {
+  display: none;
+}
+ 
+.rooms-booking-container3 {
+  display: contents;
+}
+ 
+.rooms-booking-container4 {
+  display: none;
+}
+ 
+.rooms-booking-container5 {
+  display: contents;
+}
+ 
+.rooms-booking-container6 {
+  display: none;
+}
+ 
+.rooms-booking-container7 {
+  display: contents;
+}
+ 
+.rooms-booking-room-preview-cardimage1 {
+  background-image: url('https://images.pexels.com/photos/11038192/pexels-photo-11038192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage2 {
+  background-image: url('https://images.pexels.com/photos/12277300/pexels-photo-12277300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage3 {
+  background-image: url('https://images.pexels.com/photos/3659683/pexels-photo-3659683.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage4 {
+  background-image: url('https://images.pexels.com/photos/14547145/pexels-photo-14547145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-room-preview-cardimage5 {
+  background-image: url('https://images.pexels.com/photos/18801079/pexels-photo-18801079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-inclusionscard-image {
+  background-image: url('https://images.pexels.com/photos/12277295/pexels-photo-12277295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+.rooms-booking-pricingfeatured-image {
+  background-image: url('https://images.pexels.com/photos/6394651/pexels-photo-6394651.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');
+}
+ 
+@media(max-width: 1600px) {
+  .rooms-booking-herocard-band {
+    width: 1381px;
+  }
+  .rooms-booking-availabilityinfo-card1 {
+    display: none;
+  }
+  .rooms-booking-availabilityinfo-card3 {
+    display: none;
+  }
+}
